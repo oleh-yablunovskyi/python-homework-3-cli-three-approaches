@@ -30,7 +30,7 @@ python3 -c "import src.sys_tool" # no output
 ### click_tool
 ```bash
 python3 src/click_tool.py --help
-pytho3 src/click_tool.py say --name Alice # Alice
+python3 src/click_tool.py say --name Alice # Alice
 python3 src/click_tool.py say --name peter # Name is not acceptable
 ```
 
